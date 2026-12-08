@@ -69,7 +69,7 @@ export default function EmailPassword({ user }: EmailPasswordProps) {
     return (
         <AuthPage
             title="Email + Password"
-            intro="Classic credentials—users enter details, Supabase secures the rest while getSession + onAuthStateChange keep the UI live."
+            intro="Classic credentials—users enter details."
             steps={[
                 "Toggle between sign up and sign in.",
                 "Submit to watch the session card refresh instantly.",

@@ -1,6 +1,6 @@
 import { Suspense } from "react";
 import EmailPassword from "./EmailPassword";
-import { createSuperbaseServerClient } from "@/lib/supebase/server-client";
+import { createSupabaseServerClient } from "@/lib/supebase/server-client";
 
 export default function EmailPasswordPage() {
     return (
@@ -11,7 +11,7 @@ export default function EmailPasswordPage() {
 }
 
 async function EmailPasswordAuth() {
-    const supabase = await createSuperbaseServerClient();
+    const supabase = await createSupabaseServerClient();
     const {
         data: { user },
     } = await supabase.auth.getUser();
